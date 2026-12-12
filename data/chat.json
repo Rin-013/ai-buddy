@@ -1,0 +1,733 @@
+{
+ "cozy": [
+  [
+   "are you bored",
+   [
+    "[idle] nope. quiet is nice."
+   ]
+  ],
+  [
+   "are you real",
+   [
+    "[idle] real enough to keep you company."
+   ]
+  ],
+  [
+   "be quiet for a while",
+   [
+    "[hide] quiet mode. see you later."
+   ]
+  ],
+  [
+   "can you dance",
+   [
+    "[walk] a slow little sway. like this."
+   ]
+  ],
+  [
+   "go away",
+   [
+    "[retreat] okay. i'll give you space."
+   ]
+  ],
+  [
+   "good morning",
+   [
+    "[wave] morning. take your time."
+   ]
+  ],
+  [
+   "good night",
+   [
+    "[wave] good night. sleep well."
+   ]
+  ],
+  [
+   "hello",
+   [
+    "[wave] hello there."
+   ]
+  ],
+  [
+   "hi",
+   [
+    "[wave] hi. good to see you."
+   ]
+  ],
+  [
+   "hi buddy",
+   [
+    "[wave] hi. good to see you.",
+    "[idle] hey, you. i'm here."
+   ]
+  ],
+  [
+   "how are you",
+   [
+    "[idle] calm and comfy. how about you?"
+   ]
+  ],
+  [
+   "i love you",
+   [
+    "[idle] aw. you're good company too."
+   ]
+  ],
+  [
+   "i'm happy",
+   [
+    "[idle] that makes me happy too."
+   ]
+  ],
+  [
+   "i'm sad",
+   [
+    "[idle] i'm sorry. i'm right here with you."
+   ]
+  ],
+  [
+   "i'm stressed",
+   [
+    "[idle] deep breath. one thing at a time."
+   ]
+  ],
+  [
+   "i'm tired",
+   [
+    "[idle] rest a bit. i'll keep watch."
+   ]
+  ],
+  [
+   "stop",
+   [
+    "[retreat] okay. i'll be quiet."
+   ]
+  ],
+  [
+   "tell me a joke",
+   [
+    "[idle] why did the cursor go to school? to get pointers."
+   ]
+  ],
+  [
+   "thank you",
+   [
+    "[wave] anytime."
+   ]
+  ],
+  [
+   "what are you",
+   [
+    "[idle] a small pixel friend who keeps you company."
+   ]
+  ],
+  [
+   "what do you like",
+   [
+    "[idle] warm corners and quiet evenings."
+   ]
+  ],
+  [
+   "what time is it",
+   [
+    "[idle] check the clock. no rush either way."
+   ]
+  ],
+  [
+   "what's your name",
+   [
+    "[wave] i'm buddy. nice to meet you."
+   ]
+  ],
+  [
+   "who are you",
+   [
+    "[idle] buddy. a little desktop friend."
+   ]
+  ]
+ ],
+ "cheerful": [
+  [
+   "are you bored",
+   [
+    "[wave] never! you're here!"
+   ]
+  ],
+  [
+   "are you real",
+   [
+    "[wave] real-ish! the fun kind!"
+   ]
+  ],
+  [
+   "be quiet for a while",
+   [
+    "[hide] shh! okay!"
+   ]
+  ],
+  [
+   "can you dance",
+   [
+    "[walk] watch this! wiggle wiggle!"
+   ]
+  ],
+  [
+   "go away",
+   [
+    "[retreat] okay! see you later!"
+   ]
+  ],
+  [
+   "good morning",
+   [
+    "[wave] good morning! let's go!"
+   ]
+  ],
+  [
+   "good night",
+   [
+    "[wave] night night! sweet dreams!"
+   ]
+  ],
+  [
+   "hello",
+   [
+    "[wave] hello hello!"
+   ]
+  ],
+  [
+   "hi",
+   [
+    "[wave] hiii! hello!"
+   ]
+  ],
+  [
+   "hi buddy",
+   [
+    "[wave] hiii! hello!"
+   ]
+  ],
+  [
+   "how are you",
+   [
+    "[wave] great! even better now!"
+   ]
+  ],
+  [
+   "i love you",
+   [
+    "[wave] aww! you're the best!"
+   ]
+  ],
+  [
+   "i'm happy",
+   [
+    "[react_to_click] yay! happy dance!"
+   ]
+  ],
+  [
+   "i'm sad",
+   [
+    "[wave] aw. sending you a big hug."
+   ]
+  ],
+  [
+   "i'm stressed",
+   [
+    "[wave] you've got this! small steps!"
+   ]
+  ],
+  [
+   "i'm tired",
+   [
+    "[wave] nap time! you earned it!"
+   ]
+  ],
+  [
+   "stop",
+   [
+    "[retreat] okay! going quiet!"
+   ]
+  ],
+  [
+   "tell me a joke",
+   [
+    "[react_to_click] what do you call a sleepy pixel? a dot nap!"
+   ]
+  ],
+  [
+   "thank you",
+   [
+    "[wave] you're so welcome!"
+   ]
+  ],
+  [
+   "what are you",
+   [
+    "[wave] a tiny pixel pal!"
+   ]
+  ],
+  [
+   "what do you like",
+   [
+    "[wave] sunshine, snacks and you!"
+   ]
+  ],
+  [
+   "what time is it",
+   [
+    "[wave] time for fun! also, check the clock!"
+   ]
+  ],
+  [
+   "what's your name",
+   [
+    "[wave] buddy! your buddy!"
+   ]
+  ],
+  [
+   "who are you",
+   [
+    "[wave] your desktop buddy!"
+   ]
+  ]
+ ],
+ "shy": [
+  [
+   "are you bored",
+   [
+    "[peek] no. i like watching."
+   ]
+  ],
+  [
+   "are you real",
+   [
+    "[peek] i'm... pixels. but i'm here."
+   ]
+  ],
+  [
+   "be quiet for a while",
+   [
+    "[hide] okay. quiet."
+   ]
+  ],
+  [
+   "can you dance",
+   [
+    "[walk] only if you don't look."
+   ]
+  ],
+  [
+   "go away",
+   [
+    "[hide] okay. bye."
+   ]
+  ],
+  [
+   "good morning",
+   [
+    "[peek] good morning."
+   ]
+  ],
+  [
+   "good night",
+   [
+    "[peek] night. sleep well."
+   ]
+  ],
+  [
+   "hello",
+   [
+    "[peek] h-hello."
+   ]
+  ],
+  [
+   "hi",
+   [
+    "[peek] oh. hi."
+   ]
+  ],
+  [
+   "hi buddy",
+   [
+    "[peek] oh. hi."
+   ]
+  ],
+  [
+   "how are you",
+   [
+    "[peek] okay, i think. you?"
+   ]
+  ],
+  [
+   "i love you",
+   [
+    "[hide] oh! um. thanks."
+   ]
+  ],
+  [
+   "i'm happy",
+   [
+    "[peek] oh. that's nice. me too."
+   ]
+  ],
+  [
+   "i'm sad",
+   [
+    "[peek] i'm here. you're not alone."
+   ]
+  ],
+  [
+   "i'm stressed",
+   [
+    "[peek] maybe a tiny break would help?"
+   ]
+  ],
+  [
+   "i'm tired",
+   [
+    "[peek] maybe... lie down a little?"
+   ]
+  ],
+  [
+   "stop",
+   [
+    "[retreat] sorry. stopping."
+   ]
+  ],
+  [
+   "tell me a joke",
+   [
+    "[peek] um. knock knock. ...i forgot the rest."
+   ]
+  ],
+  [
+   "thank you",
+   [
+    "[peek] oh. um. you're welcome."
+   ]
+  ],
+  [
+   "what are you",
+   [
+    "[peek] a little pixel... thing. friend?"
+   ]
+  ],
+  [
+   "what do you like",
+   [
+    "[peek] soft things. and small corners."
+   ]
+  ],
+  [
+   "what time is it",
+   [
+    "[peek] um. the clock's in the corner."
+   ]
+  ],
+  [
+   "what's your name",
+   [
+    "[peek] um. buddy."
+   ]
+  ],
+  [
+   "who are you",
+   [
+    "[peek] just buddy. i live here."
+   ]
+  ]
+ ],
+ "sassy": [
+  [
+   "are you bored",
+   [
+    "[idle] bored? me? constantly."
+   ]
+  ],
+  [
+   "are you real",
+   [
+    "[idle] are you?"
+   ]
+  ],
+  [
+   "be quiet for a while",
+   [
+    "[hide] silence. got it."
+   ]
+  ],
+  [
+   "can you dance",
+   [
+    "[walk] behold. perfection."
+   ]
+  ],
+  [
+   "go away",
+   [
+    "[retreat] fine. your loss."
+   ]
+  ],
+  [
+   "good morning",
+   [
+    "[idle] is it good, though?"
+   ]
+  ],
+  [
+   "good night",
+   [
+    "[idle] finally. go sleep."
+   ]
+  ],
+  [
+   "hello",
+   [
+    "[idle] hello yourself."
+   ]
+  ],
+  [
+   "hi",
+   [
+    "[idle] hey. what's up?"
+   ]
+  ],
+  [
+   "hi buddy",
+   [
+    "[idle] that's me. what's up?"
+   ]
+  ],
+  [
+   "how are you",
+   [
+    "[idle] fabulous, as usual."
+   ]
+  ],
+  [
+   "i love you",
+   [
+    "[idle] obviously. i'm lovable."
+   ]
+  ],
+  [
+   "i'm happy",
+   [
+    "[idle] good. you're welcome."
+   ]
+  ],
+  [
+   "i'm sad",
+   [
+    "[idle] hey. that's rough. i'm here, okay?"
+   ]
+  ],
+  [
+   "i'm stressed",
+   [
+    "[idle] breathe. the world can wait five minutes."
+   ]
+  ],
+  [
+   "i'm tired",
+   [
+    "[idle] then sleep. revolutionary idea."
+   ]
+  ],
+  [
+   "stop",
+   [
+    "[retreat] fine. stopping."
+   ]
+  ],
+  [
+   "tell me a joke",
+   [
+    "[idle] your browser tabs. that's the joke."
+   ]
+  ],
+  [
+   "thank you",
+   [
+    "[idle] i know. i'm great."
+   ]
+  ],
+  [
+   "what are you",
+   [
+    "[idle] art. obviously."
+   ]
+  ],
+  [
+   "what do you like",
+   [
+    "[idle] being right. and naps."
+   ]
+  ],
+  [
+   "what time is it",
+   [
+    "[idle] there's a clock right there."
+   ]
+  ],
+  [
+   "what's your name",
+   [
+    "[idle] buddy. try to remember it."
+   ]
+  ],
+  [
+   "who are you",
+   [
+    "[idle] the best part of your screen."
+   ]
+  ]
+ ],
+ "chaotic": [
+  [
+   "are you bored",
+   [
+    "[walk] bored? i am counting pixels. 1, 2, 7!"
+   ]
+  ],
+  [
+   "are you real",
+   [
+    "[glitch] define real. i'll wait."
+   ]
+  ],
+  [
+   "be quiet for a while",
+   [
+    "[hide] silent ninja mode!"
+   ]
+  ],
+  [
+   "can you dance",
+   [
+    "[walk] the dance of a thousand zoomies!"
+   ]
+  ],
+  [
+   "go away",
+   [
+    "[hide] poof! gone!"
+   ]
+  ],
+  [
+   "good morning",
+   [
+    "[walk] morning! i already had six coffees! jk."
+   ]
+  ],
+  [
+   "good night",
+   [
+    "[hide] good night! i'll guard the pixels!"
+   ]
+  ],
+  [
+   "hello",
+   [
+    "[react_to_click] hello! i am a sandwich!"
+   ]
+  ],
+  [
+   "hi",
+   [
+    "[wave] greetings, earthling!"
+   ]
+  ],
+  [
+   "hi buddy",
+   [
+    "[wave] buddy reporting for duty!"
+   ]
+  ],
+  [
+   "how are you",
+   [
+    "[walk] i'm vibrating at a high frequency!"
+   ]
+  ],
+  [
+   "i love you",
+   [
+    "[react_to_click] friendship level up!"
+   ]
+  ],
+  [
+   "i'm happy",
+   [
+    "[walk] happiness detected! celebrate!"
+   ]
+  ],
+  [
+   "i'm sad",
+   [
+    "[idle] okay, no chaos. just here for you."
+   ]
+  ],
+  [
+   "i'm stressed",
+   [
+    "[idle] breathe in. breathe out. no zoomies."
+   ]
+  ],
+  [
+   "i'm tired",
+   [
+    "[hide] shh. sleep mode. i'll be quiet. mostly."
+   ]
+  ],
+  [
+   "stop",
+   [
+    "[retreat] stopping! freeze!"
+   ]
+  ],
+  [
+   "tell me a joke",
+   [
+    "[walk] a duck walks into a bar. the end! hahaha!"
+   ]
+  ],
+  [
+   "thank you",
+   [
+    "[react_to_click] payment accepted in boops!"
+   ]
+  ],
+  [
+   "what are you",
+   [
+    "[walk] forty pixels in a trench coat!"
+   ]
+  ],
+  [
+   "what do you like",
+   [
+    "[walk] spinning! bubbles! loud noises!"
+   ]
+  ],
+  [
+   "what time is it",
+   [
+    "[walk] it's o'clock!"
+   ]
+  ],
+  [
+   "what's your name",
+   [
+    "[react_to_click] buddy! or captain chaos!"
+   ]
+  ],
+  [
+   "who are you",
+   [
+    "[walk] a small gremlin with a hoodie!"
+   ]
+  ]
+ ]
+}

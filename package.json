@@ -1,0 +1,16 @@
+{
+  "name": "ai-buddy",
+  "version": "0.1.0",
+  "description": "A local AI desktop companion: a little pixel character who keeps you company and chats with you, all on your own PC.",
+  "private": true,
+  "license": "MIT",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "art": "node tools/make-art.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1"
+  }
+}

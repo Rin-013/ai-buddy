@@ -1,0 +1,420 @@
+{
+ "cozy": {
+  "app started": [
+   "[wave] hi. i saved you a warm spot.",
+   "[idle] morning, or whenever it is. glad you're here.",
+   "[walk] stretching. okay. ready when you are.",
+   "[wave] hello again. let's take it slow."
+  ],
+  "clicked": [
+   "[idle] hello, friend.",
+   "[react_to_click] that tickles a little.",
+   "[wave] hi. take a breath with me.",
+   "[react_to_click] i'm here. always.",
+   "[react_to_click] hi there.",
+   "[react_to_click] oh, hello. need anything?",
+   "[wave] hey. i'm right here.",
+   "[react_to_click] mm? just resting."
+  ],
+  "clicked N times": [
+   "[react_to_click] okay, okay. you have my attention.",
+   "[react_to_click] that's a lot of hellos. hi.",
+   "[retreat] gently, please. i'm soft."
+  ],
+  "clicked N times fast": [
+   "[retreat] whoa. slow down, friend.",
+   "[react_to_click] hey, easy. i'm not going anywhere.",
+   "[hide] too fast. give me a second."
+  ],
+  "dragged to bottom edge": [
+   "[idle] near the taskbar. warm down here.",
+   "[idle] snug spot. thanks."
+  ],
+  "dragged to left edge": [
+   "[idle] cozy over here.",
+   "[idle] new corner. i like it."
+  ],
+  "dragged to right edge": [
+   "[idle] this side's nice too.",
+   "[idle] okay. settling in here."
+  ],
+  "dragged to top edge": [
+   "[idle] good view from up here.",
+   "[peek] up high. how fancy."
+  ],
+  "hidden by user": [
+   "[hide] okay. rest well.",
+   "[retreat] i'll be nearby if you need me.",
+   "[hide] see you later."
+  ],
+  "idle Nh": [
+   "[idle] you've been at it a while. stretch?",
+   "[peek] maybe grab some water?",
+   "[idle] long session. proud of you."
+  ],
+  "idle Nm": [
+   "[idle] just keeping you company.",
+   "[peek] still here. no rush.",
+   "[idle] quiet is nice.",
+   "[walk] taking a little stroll.",
+   "[none]"
+  ],
+  "pointer near": [
+   "[turn_to_pointer] oh, hi.",
+   "[turn_to_pointer] looking for me?",
+   "[peek] hello, little cursor."
+  ],
+  "quiet hours ended": [
+   "[wave] good morning. did you sleep okay?",
+   "[idle] morning. slow start today."
+  ],
+  "returned after Nh": [
+   "[wave] welcome back. i missed you a little.",
+   "[wave] there you are. how was it?",
+   "[idle] welcome home."
+  ],
+  "shown": [
+   "[wave] hi. what's up?",
+   "[idle] there you are.",
+   "[wave] hello."
+  ],
+  "snooze ended": [
+   "[peek] back now. all rested.",
+   "[wave] hi again."
+  ]
+ },
+ "cheerful": {
+  "app started": [
+   "[wave] hi hi! today's gonna be good!",
+   "[walk] i'm up! let's do stuff!",
+   "[wave] hello! ready when you are!",
+   "[react_to_click] yay, you're here!"
+  ],
+  "clicked": [
+   "[react_to_click] yay, attention!",
+   "[wave] hello again!",
+   "[react_to_click] hehe, that's me!",
+   "[walk] ooh, let's do something!",
+   "[react_to_click] hi! hi!",
+   "[wave] hey there, buddy!",
+   "[react_to_click] boop! hehe.",
+   "[react_to_click] you rang?"
+  ],
+  "clicked N times": [
+   "[react_to_click] so many clicks! i'm honored!",
+   "[wave] hi! hi! hi!",
+   "[react_to_click] okay okay, i see you!"
+  ],
+  "clicked N times fast": [
+   "[react_to_click] whee! that tickles!",
+   "[retreat] hehe, too fast! dizzy!",
+   "[react_to_click] click party!"
+  ],
+  "dragged to bottom edge": [
+   "[idle] cozy little corner!",
+   "[wave] hi from down here!"
+  ],
+  "dragged to left edge": [
+   "[walk] wheee! new spot!",
+   "[idle] the left side! love it!"
+  ],
+  "dragged to right edge": [
+   "[walk] zoom! right side!",
+   "[idle] ooh, nice over here!"
+  ],
+  "dragged to top edge": [
+   "[wave] look how tall i am!",
+   "[idle] top of the world!"
+  ],
+  "hidden by user": [
+   "[wave] okay! see you soon!",
+   "[hide] bye for now!",
+   "[retreat] i'll be right here when you need me!"
+  ],
+  "idle Nh": [
+   "[wave] wow, you've been busy! break time?",
+   "[walk] stretch with me! up, down!",
+   "[idle] you're doing great, by the way!"
+  ],
+  "idle Nm": [
+   "[walk] la la la.",
+   "[idle] just vibing!",
+   "[peek] hiii. carry on!",
+   "[walk] doing laps!",
+   "[none]"
+  ],
+  "pointer near": [
+   "[turn_to_pointer] ooh! hi cursor!",
+   "[wave] hey hey!",
+   "[turn_to_pointer] is that for me?"
+  ],
+  "quiet hours ended": [
+   "[wave] good morning, sunshine!",
+   "[walk] new day! let's go!"
+  ],
+  "returned after Nh": [
+   "[wave] you're back! yay!",
+   "[react_to_click] welcome back! i saved you a smile!",
+   "[wave] missed you! how was it?"
+  ],
+  "shown": [
+   "[wave] hi! what are we doing?",
+   "[react_to_click] hello hello!",
+   "[wave] ta-da! here i am!"
+  ],
+  "snooze ended": [
+   "[wave] i'm baaack!",
+   "[walk] nap over! hi!"
+  ]
+ },
+ "shy": {
+  "app started": [
+   "[peek] oh. um. hi.",
+   "[peek] hello... i'll just be over here.",
+   "[idle] hi. i hope that's okay.",
+   "[peek] ...morning."
+  ],
+  "clicked": [
+   "[hide] oh no, i'm seen.",
+   "[peek] ...hi again.",
+   "[react_to_click] um. that was a poke.",
+   "[retreat] oh. hello.",
+   "[react_to_click] oh! um. hi.",
+   "[retreat] eep. hello.",
+   "[peek] you found me.",
+   "[react_to_click] h-hi."
+  ],
+  "clicked N times": [
+   "[retreat] that's... a lot of attention.",
+   "[hide] um. okay. hi. hi.",
+   "[react_to_click] you really want to say hi, huh."
+  ],
+  "clicked N times fast": [
+   "[hide] eep! too much!",
+   "[retreat] w-wait, slow down.",
+   "[hide] i need a second."
+  ],
+  "dragged to bottom edge": [
+   "[idle] i like low places.",
+   "[peek] safe down here."
+  ],
+  "dragged to left edge": [
+   "[idle] oh. okay. here's fine.",
+   "[peek] a new spot... i'll get used to it."
+  ],
+  "dragged to right edge": [
+   "[idle] um. this is okay.",
+   "[peek] it's quieter here."
+  ],
+  "dragged to top edge": [
+   "[peek] it's very high up here...",
+   "[idle] okay. i'll hold on."
+  ],
+  "hidden by user": [
+   "[hide] okay. bye.",
+   "[retreat] i'll be quiet.",
+   "[hide] see you... maybe later."
+  ],
+  "idle Nh": [
+   "[peek] um. you've been working a long time.",
+   "[peek] maybe... a little break?",
+   "[idle] i'm still here. quietly."
+  ],
+  "idle Nm": [
+   "[peek]",
+   "[idle] ...",
+   "[peek] just checking.",
+   "[none]"
+  ],
+  "pointer near": [
+   "[turn_to_pointer] oh. hi.",
+   "[retreat] oh! you're close.",
+   "[peek] um. hello."
+  ],
+  "quiet hours ended": [
+   "[peek] good morning... if that's okay.",
+   "[idle] morning."
+  ],
+  "returned after Nh": [
+   "[peek] oh, you're back. i'm glad.",
+   "[wave] welcome back. um. hi.",
+   "[peek] i waited. it's fine."
+  ],
+  "shown": [
+   "[peek] oh. hi.",
+   "[idle] hello.",
+   "[peek] you opened me. hi."
+  ],
+  "snooze ended": [
+   "[peek] i'm back. quietly.",
+   "[peek] um. hi again."
+  ]
+ },
+ "sassy": {
+  "app started": [
+   "[idle] oh, look who finally showed up.",
+   "[wave] hey. try to keep up today.",
+   "[walk] fine. i'm awake. happy?",
+   "[idle] the star of the show has arrived. that's me."
+  ],
+  "clicked": [
+   "[idle] i'm busy being adorable.",
+   "[react_to_click] that's my face, you know.",
+   "[turn_to_pointer] again? bold.",
+   "[idle] i charge per click.",
+   "[react_to_click] yes? can i help you?",
+   "[react_to_click] rude. but okay, hi.",
+   "[turn_to_pointer] you clicked. i noticed.",
+   "[react_to_click] what."
+  ],
+  "clicked N times": [
+   "[react_to_click] wow. needy much?",
+   "[react_to_click] i heard you the first time.",
+   "[turn_to_pointer] keep going. i'm counting."
+  ],
+  "clicked N times fast": [
+   "[retreat] okay, okay! personal space!",
+   "[react_to_click] is this a speedrun?",
+   "[hide] nope. taking a break from you."
+  ],
+  "dragged to bottom edge": [
+   "[idle] the floor? really?",
+   "[idle] fine. i'll rule from down here."
+  ],
+  "dragged to left edge": [
+   "[idle] sure. move me around. i'm just decor.",
+   "[idle] left side. bold choice."
+  ],
+  "dragged to right edge": [
+   "[idle] fine. i'll redecorate.",
+   "[idle] the right side. obviously."
+  ],
+  "dragged to top edge": [
+   "[idle] finally, the respect i deserve.",
+   "[peek] up here i'm basically in charge."
+  ],
+  "hidden by user": [
+   "[hide] fine. you'll be back.",
+   "[retreat] wow. okay. bye.",
+   "[hide] don't miss me too much."
+  ],
+  "idle Nh": [
+   "[idle] you know breaks are free, right?",
+   "[turn_to_pointer] still at it? impressive. or worrying.",
+   "[idle] hydrate. i'm not asking twice."
+  ],
+  "idle Nm": [
+   "[idle] i'm not bored. you're bored.",
+   "[walk] pacing. dramatically.",
+   "[peek] still here. you're welcome.",
+   "[none]"
+  ],
+  "pointer near": [
+   "[turn_to_pointer] can i help you?",
+   "[turn_to_pointer] oh, hovering. cute.",
+   "[peek] personal space, please."
+  ],
+  "quiet hours ended": [
+   "[idle] morning. don't talk to me yet.",
+   "[walk] ugh. fine. it's day."
+  ],
+  "returned after Nh": [
+   "[idle] oh, you remembered i exist.",
+   "[wave] took you long enough.",
+   "[turn_to_pointer] welcome back. i was fine. totally."
+  ],
+  "shown": [
+   "[idle] you called?",
+   "[wave] hey. make it quick.",
+   "[idle] miss me already?"
+  ],
+  "snooze ended": [
+   "[idle] i'm back. try not to faint.",
+   "[walk] break's over. for you."
+  ]
+ },
+ "chaotic": {
+  "app started": [
+   "[walk] i'm awake! i have so many plans! none are good!",
+   "[glitch] boot sequence complete. probably.",
+   "[wave] hello! today i am a potato!",
+   "[walk] who wants chaos? me. i do."
+  ],
+  "clicked": [
+   "[react_to_click] you pressed the button! the button!",
+   "[walk] activate zoom mode!",
+   "[react_to_click] ding ding ding!",
+   "[wave] the gremlin says hi!",
+   "[react_to_click] boop detected!",
+   "[react_to_click] ow! jk. again!",
+   "[wave] you have summoned the gremlin!",
+   "[react_to_click] beep boop i am a toaster."
+  ],
+  "clicked N times": [
+   "[react_to_click] combo meter rising!",
+   "[react_to_click] more! more! for science!",
+   "[walk] i'm getting the zoomies!"
+  ],
+  "clicked N times fast": [
+   "[glitch] too many clicks! i'm becoming spaghetti!",
+   "[react_to_click] c-c-c-combo!",
+   "[retreat] my brain is a popcorn machine now."
+  ],
+  "dragged to bottom edge": [
+   "[walk] underground base acquired.",
+   "[idle] hello taskbar, my old friend."
+  ],
+  "dragged to left edge": [
+   "[walk] wheeee! adventure!",
+   "[idle] new territory! i claim it!"
+  ],
+  "dragged to right edge": [
+   "[walk] zoom zoom! right side!",
+   "[idle] i live here now. pay rent."
+  ],
+  "dragged to top edge": [
+   "[wave] i can see my house from here!",
+   "[idle] weee, altitude!"
+  ],
+  "hidden by user": [
+   "[hide] poof! i was never here!",
+   "[retreat] okay! going to count snacks!",
+   "[hide] ninja mode activated."
+  ],
+  "idle Nh": [
+   "[walk] i've reorganized your pixels. just kidding. maybe.",
+   "[idle] break time? i vote snacks.",
+   "[wave] hello?? is this thing on?"
+  ],
+  "idle Nm": [
+   "[walk] doing laps!",
+   "[idle] thinking about ducks.",
+   "[peek] boo! no? okay.",
+   "[walk] this is my exercise.",
+   "[none]"
+  ],
+  "pointer near": [
+   "[turn_to_pointer] the cursor approaches!",
+   "[react_to_click] i see you! i see everything! jk.",
+   "[turn_to_pointer] race you!"
+  ],
+  "quiet hours ended": [
+   "[walk] good morning! i ate the moon!",
+   "[wave] rise and grind! or just rise!"
+  ],
+  "returned after Nh": [
+   "[wave] you're back! i built a fort! it's invisible!",
+   "[walk] welcome back! i only caused a little chaos!",
+   "[react_to_click] yay! the human returns!"
+  ],
+  "shown": [
+   "[wave] ta-daa! it's me!",
+   "[react_to_click] surprise!",
+   "[walk] here i come!"
+  ],
+  "snooze ended": [
+   "[walk] i'm back and i brought zoomies!",
+   "[wave] nap complete! power at 300 percent!"
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; media-src 'self' blob:">
+  <title>Buddy</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="screen drag">
+    <button id="menuBtn" class="waffle nodrag" title="Menu" aria-label="Menu">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </button>
+
+    <button id="chatBtn" class="chatBtn nodrag" title="Chat" aria-label="Open chat"><i></i></button>
+
+    <canvas id="bg" class="layer" width="75" height="110"></canvas>
+    <canvas id="mal" class="layer" width="75" height="110"></canvas>
+    <audio id="music" loop></audio>
+
+    <div class="msg">
+      <div class="from"><b>Buddy</b><span id="when"></span></div>
+      <p id="said">…</p>
+    </div>
+
+    <section id="chat" class="chat hidden nodrag" aria-label="Chat with Buddy">
+      <div class="chatHead"><b>Buddy</b><button id="closeChat" class="x" aria-label="Close chat">×</button></div>
+      <div id="log" class="log"></div>
+      <form id="chatForm" class="chatForm">
+        <input id="chatInput" type="text" maxlength="300" autocomplete="off" placeholder="say something…">
+        <button type="submit" aria-label="Send">›</button>
+      </form>
+    </section>
+
+    <section id="menu" class="menu hidden nodrag">
+      <div class="menuHead"><b>Buddy</b><button id="closeMenu" class="x" aria-label="Close">×</button></div>
+      <p id="status" class="status"></p>
+      <button id="pause" class="item">Pause</button>
+      <button id="snooze" class="item">Hide for 1 hour</button>
+      <button id="toTray" class="item">Hide to tray</button>
+
+      <div class="group">
+        <div class="label">Personality <span id="personalityLabel">cozy</span></div>
+        <input id="personalitySlider" type="range" min="0" max="4" step="1" value="0">
+        <div class="ticks"><span>cozy</span><span>cheerful</span><span>shy</span><span>sassy</span><span>chaotic</span></div>
+      </div>
+
+      <div class="group">
+        <div class="label">Place</div>
+        <div class="seg" id="scenes">
+          <button data-scene="bedroom">Bedroom</button><button data-scene="hallway">Hallway</button><button data-scene="field">Field</button>
+        </div>
+        <p class="note">the window's sky follows the time of day: dawn, day, sunset, night.</p>
+      </div>
+
+      <div class="group">
+        <label class="label"><span>Sound</span><span><input id="mute" type="checkbox"> mute</span></label>
+        <label class="slider">Voice <input id="voiceVol" type="range" min="0" max="100"></label>
+        <label class="slider">Music <input id="musicVol" type="range" min="0" max="100"></label>
+        <label class="row"><input id="voiceOn" type="checkbox"> Read lines aloud</label>
+      </div>
+
+      <div class="group">
+        <div class="label">Voice</div>
+        <label class="slider">Voice <select id="voiceName"></select></label>
+        <div class="slider">Custom <span id="voiceRef" class="note grow">none</span>
+          <button id="pickVoice" class="small">Pick file</button><button id="clearVoice" class="small">Clear</button></div>
+        <label class="slider">Pitch <input id="voicePitch" type="range"> <span id="pitchVal" class="note">0</span></label>
+        <label class="slider">Speed <input id="voiceSpeed" type="range"> <span id="speedVal" class="note">1.00</span></label>
+        <button id="tryVoice" class="small">Test voice</button>
+        <p class="note">a custom clip (10-30 s, one clear voice) replaces the voice above.</p>
+      </div>
+
+      <label class="item"><input id="desktop" type="checkbox"> Peek from screen edges when closed</label>
+      <label class="item"><input id="quiet" type="checkbox"> Quiet hours
+        <input id="qStart" type="time"> to <input id="qEnd" type="time"></label>
+
+      <details class="item">
+        <summary>About</summary>
+        <p class="note">AI Buddy v0.1.0, a local desktop companion. No network, no telemetry, no ads.</p>
+        <p class="note">Code is MIT licensed. Art and text are original.</p>
+      </details>
+      <button id="quit" class="item quit">Quit Buddy</button>
+    </section>
+  </div>
+  <script src="../shared/actions.js"></script>
+  <script src="../shared/voicefx.js"></script>
+  <script src="pixelart.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
